@@ -1,0 +1,8 @@
+{
+  "GSE219098_RAW.tar": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE219nnn/GSE219098/suppl/GSE219098_RAW.tar",
+    "sha256": "32d1ffa1e6a3d73f6082aed6a09ed78eca28b8f2b51d7daa2d538709710b4eb7",
+    "bytes": 165007360,
+    "verified": "2026-11-26"
+  }
+}
