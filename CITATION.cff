@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this software and the original data."
-title: "How much B-cell clonal diversity remains after matching sampling depth?"
+title: "Which B-cell groups recur across vaccine visits after matching donor and sampling depth?"
 authors:
   - family-names: Ventura Cruz
     given-names: Rodrigo Salvador

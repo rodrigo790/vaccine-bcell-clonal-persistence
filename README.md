@@ -1,14 +1,14 @@
-# How much B-cell clonal diversity remains after matching sampling depth?
+# Which B-cell groups recur across vaccine visits after matching donor and sampling depth?
 
 Twenty-seven BCR libraries contributed to a comparison at 3,041 assigned cells per library. The outputs preserve collection visit and sorting fraction. Each point in the figure is one library.
 
-![How much B-cell clonal diversity remains after matching sampling depth?](results/clonal_trajectories.png)
+![Which B-cell groups recur across vaccine visits after matching donor and sampling depth?](results/clonal_trajectories.png)
 
 ## Study design
 
 Read the GSE219098 processed archive. Retain high-confidence productive IGH calls from called cells. Remove ambiguous multiple-clone barcodes within each library. Estimate Shannon entropy using natural logarithms. Draw 50 subsamples without replacement at the smallest eligible library size.
 
-The processed TAR contains contig and consensus files. Its clone identifiers are library-local. Persistence within a person and concordance with GEX/ADT require cross-library donor and barcode mappings. The reported endpoint is within-library diversity.
+The donor-resolved analysis links nine non-spike-sorted libraries to the authors’ singlet assignments. It includes 68,973 eligible cells from three donors over five visits. For each donor and visit, 6–78 distinct heavy-chain groups were also observed at another visit. The month-six libraries lack a matching demultiplexing file in this deposit. Exact matches can miss somatically diverged relatives, and sparse sampling limits detection of rare groups.
 
 ## Reproduce
 
@@ -19,6 +19,7 @@ python -m pip install -r requirements.txt
 python -m unittest discover -v
 python verify.py
 python analysis.py
+python longitudinal.py
 ```
 
 The checksum command verifies the committed release. Reruns can change benchmark timings, compressed file timestamps and rendered graphics.
@@ -32,3 +33,12 @@ The checksum command verifies the committed release. Reruns can change benchmark
 - [Original data or method](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE219098)
 
 The MIT license covers repository code. Original datasets, model weights and structural coordinates retain the terms of their providers. Only aggregate results are redistributed here.
+
+
+### Donor-resolved analysis
+
+Use library plus barcode to join high-confidence productive heavy-chain calls and demultiplexed singlets (singlet posterior ≥0.95). Within each donor define an observational group by exact V call, J call and nucleotide junction. Count reobservation across visits, then draw 320 cells per donor and visit for each of 50 repeats. The multimodal analysis matches the same cells to RNA and surface-protein counts and reports within-library rank concordance. Counts can reflect sequencing depth.
+
+![Reobservation within donors](results/donor_recurrence.png)
+
+[Donor and visit counts](results/donor_visit_metrics.csv) · [RNA and surface-protein concordance](results/multimodal_concordance.csv)

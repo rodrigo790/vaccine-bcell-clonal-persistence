@@ -4,5 +4,29 @@
     "sha256": "32d1ffa1e6a3d73f6082aed6a09ed78eca28b8f2b51d7daa2d538709710b4eb7",
     "bytes": 165007360,
     "verified": "2026-11-26"
+  },
+  "GSE219098_demux_best_files.tar.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE219nnn/GSE219098/suppl/GSE219098_demux_best_files.tar.gz",
+    "sha256": "b7cf95ccc97d5b98b6e0b94c20504a2f42426e9798d5d8e681f9cad85dba8f5b",
+    "bytes": 6364837,
+    "verified": "2026-11-26"
+  },
+  "GSE219098_barcodes_tsv_files.tar.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE219nnn/GSE219098/suppl/GSE219098_barcodes_tsv_files.tar.gz",
+    "sha256": "e96c5ad8aefeea3a5b594cb2d574a9acc3504ca8faf58253ad612b5422dc2089",
+    "bytes": 40179786,
+    "verified": "2026-11-26"
+  },
+  "GSE219098_features_tsv_files.tar.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE219nnn/GSE219098/suppl/GSE219098_features_tsv_files.tar.gz",
+    "sha256": "9264c50c7e87070de30e0b166d0258b07ccdf60153d18ea398eb35c32cd3e12a",
+    "bytes": 7318434,
+    "verified": "2026-11-26"
+  },
+  "GSE219098_matrix_mtx_files.tar.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE219nnn/GSE219098/suppl/GSE219098_matrix_mtx_files.tar.gz",
+    "sha256": "2adf7cc4fa1bcb26bb0641b4dcfcc8997f9af4dbeccc1abbe4c67e09b2024e5c",
+    "bytes": 2925845743,
+    "verified": "2026-11-26"
   }
 }
